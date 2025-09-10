@@ -1,0 +1,35 @@
+# Core LangChain dependencies - latest versions compatible with Python 3.12
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# LangChain integrations
+langchain-huggingface>=0.0.3
+langchain-ollama>=0.1.0
+
+# Graph database
+neo4j>=5.19.0
+langchain-neo4j>=0.0.5
+
+# PDF processing
+pypdf>=4.0.0
+
+# HuggingFace embeddings - updated versions for Python 3.12
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+torch>=2.0.0
+tokenizers>=0.19.0
+
+# Additional dependencies - Python 3.12 compatible versions
+numpy>=1.26.0
+requests>=2.31.0
+pydantic>=2.7.0
+typing-extensions>=4.8.0
+
+# Required for Python 3.12 compatibility
+setuptools>=68.0.0
+wheel>=0.41.0
+
+# Optional but recommended for better performance
+accelerate>=0.30.0
